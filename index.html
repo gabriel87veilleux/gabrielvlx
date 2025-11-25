@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chute de drone en Moldavie - Info</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS GENERAL */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f0f2f5; /* Gris très clair style réseau social/info */
+            margin: 20px;
+            color: #333;
+        }
+
+        /* --- UTILISATION DES IDs (#) --- */
+
+        #en-tete-article {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-bottom: 4px solid #0055a4; /* Bleu FranceInfo */
+        }
+
+        #titre-principal {
+            color: #1a1a1a;
+            font-size: 1.8em;
+            margin-top: 0;
+        }
+
+        #infos-publi {
+            font-size: 0.9em;
+            color: #666;
+            font-weight: bold;
+        }
+
+        /* ID pour la zone Flexbox */
+        #conteneur-visuel {
+            display: flex;              /* Active la Flexbox */
+            justify-content: center;    /* Centre les éléments */
+            gap: 20px;                  /* Espace entre les images */
+            background-color: #e1e4e8;  /* Fond gris pour la zone image */
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* ID pour le style des images */
+        #conteneur-visuel img {
+            width: 45%;                 /* Chaque image prend 45% de la place */
+            height: auto;               /* Hauteur automatique */
+            border: 2px solid white;
+            object-fit: cover;          /* Pour bien remplir le cadre */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* ID pour le corps du texte */
+        #corps-texte {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            line-height: 1.6;
+        }
+       
+        #citation-police {
+            background-color: #fff3cd; /* Fond jaune pâle pour l'alerte */
+            padding: 15px;
+            border-left: 5px solid #ffc107;
+            font-style: italic;
+            margin: 15px 0;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="en-tete-article">
+        <h1 id="titre-principal">Des habitants évacués dans le nord-ouest de la Moldavie après la chute d'un drone</h1>
+        <p id="infos-publi">
+            Article rédigé par franceinfo avec AFP<br>
+            France Télévisions — Publié le 25/11/2025 10:36
+        </p>
+    </div>
+
+    <div id="corps-texte">
+       
+        <p>
+            Selon une photo publiée sur les réseaux sociaux, le drone est posé, l'air intact, sur le toit en tôle ondulé d'une maison. La police moldave a annoncé l'évacuation des habitants de Cuhurestii de Jos, au nord-ouest du pays voisin de l'Ukraine, après la chute d'un drone sur une maison, mardi 25 novembre.
+        </p>
+
+        <div id="conteneur-visuel">
+            <img src="https://images.unsplash.com/photo-1506947411487-a56738267384?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Drone militaire illustration">
+           
+            <img src="https://images.unsplash.com/photo-1596627827721-36c581d69109?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Zone de police bouclée">
+        </div>
+        <div id="citation-police">
+            "L'unité technique des explosifs de la police est en route vers les lieux. Les habitants ont été évacués et la zone a été bouclée par la police", a ajouté la police, sans préciser le nombre de personnes évacuées.
+        </div>
+
+        <p>
+            Selon une photo publiée sur Facebook par la police, le drone est posé, l'air intact, sur le toit en tôle ondulé d'une maison en parpaings. Un peu plus tôt, la police aux frontières moldave avait annoncé l'intrusion d'un drone Shahed sur son territoire, après une nuit de frappes massives russes sur l'Ukraine.
+        </p>
+
+        <p>
+            "L'appareil aérien a été détecté en direction de Vinogradovca - Vulcanesti, se déplaçant ensuite vers la frontière avec la Roumanie" qu'il a traversée, a précisé la police des frontières, citant le ministère moldave de la Défense et ajoutant avoir immédiatement informé "la partie roumaine".
+        </p>
+
+        <p>
+            La Roumanie a de son côté annoncé deux nouvelles incursions de drones dans son espace aérien mardi matin et le déploiement de plusieurs avions de chasse.
+        </p>
+
+    </div>
+
+</body>
+</html>
+
